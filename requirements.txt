@@ -1,0 +1,9 @@
+streamlit>=1.40
+numpy
+scikit-learn
+sentence-transformers
+anthropic
+openai
+requests
+beautifulsoup4
+python-dotenv
