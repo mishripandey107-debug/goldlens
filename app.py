@@ -119,6 +119,7 @@ SUGGESTIONS = [
     ("🏅", "What is BIGOD and how is it backed by gold?"),
     ("⛓️", "What is blockchain, and what is BNB Chain?"),
     ("⚠️", "What are the risks of holding gold tokens?"),
+    ("🌐", "What is Web3 and how do gold tokens fit in?"),
 ]
 
 # ---------------------------------------------------------------- sidebar
@@ -153,6 +154,7 @@ if not st.session_state.messages:
   <p>{config.APP_TAGLINE}</p>
   <div class="badge-row">
     <span class="badge">Gold-backed tokens</span><span class="badge">Blockchain basics</span>
+    <span class="badge">Web3</span>
     <span class="badge">BIGOD explained</span><span class="badge">Cited answers</span>
   </div>
 </div>

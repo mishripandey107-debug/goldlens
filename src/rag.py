@@ -7,9 +7,9 @@ from . import config, llm
 from .chunker import load_corpus, to_dicts
 from .retriever import Hit, Retriever
 
-SYSTEM_PROMPT = """You are AurumIQ, an educational assistant about gold-backed tokens, blockchain \
-and the BINGOLD / BIGOD project.
-
+SYSTEM_PROMPT = """""1. Answer ONLY from the numbered CONTEXT passages. If the context does not contain the answer, reply exactly: \
+"I don't have any official information about it, I'm sorry." Never invent figures, \
+dates, prices, partnerships or promises.
 Rules:
 1. Answer ONLY from the numbered CONTEXT passages. If the context does not contain the answer, say you \
 don't have that information and suggest checking the official website (bingold.to). Never invent figures, \
@@ -22,9 +22,8 @@ explain the considerations and the risks instead, and note that this is not fina
 6. Keep answers concise: short paragraphs, or a short list when listing items."""
 
 OFF_TOPIC_REPLY = (
-    "I couldn't find that in my knowledge base. I can help with what BINGOLD and the BIGOD token are, "
-    "how gold-backed tokens and blockchains work, and the risks to understand. For anything else about the "
-    "project, please check the official website: bingold.to."
+    "I don't have any official information about it, I'm sorry. "
+    "You can check the official website: bingold.to."
 )
 
 
